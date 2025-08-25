@@ -1,0 +1,7 @@
+#!name=WPS国际版去广告
+
+[MITM]
+hostname = %APPEND% firebaseremoteconfig.googleapis.com
+
+[Script]
+WPS国际版去广告 = type=http-response,pattern=^https:\/\/firebaseremoteconfig\.googleapis\.com\/v1\/projects\/wps-ios-351108\/namespaces\/firebase:fetch\?key=.*?,requires-body=1,max-size=0,binary-body-mode=0,script-path=https://raw.githubusercontent.com/fmz200/wool_scripts/refs/heads/main/Scripts/wps/WPS.js,script-update-interval=0
